@@ -1,9 +1,18 @@
 # Treasure maze · Deep Q-learning
 
-[View the training notebook](treasure-maze.ipynb)
+[Training notebook](treasure-maze.ipynb) · [Original coursework](https://github.com/MarcusBullock22/computer-science-coursework/tree/master/CS-370)
 
-This CS 370 project explores how a pirate agent finds treasure by balancing exploration and exploitation. Follow the maze definition, the model, experience replay and the final check across starting positions.
+A pirate agent learns a route to treasure by balancing exploration with the rewards predicted by a neural network. Experience replay trains the model on earlier moves. Evaluation covers multiple starting positions.
 
-## Reproduction requirements
+## Notebook environment
 
-The original course environment supplied two modules that were never committed to the source repository. To run the notebook, provide your licensed copies of `TreasureMaze.py` and `GameExperience.py` alongside it. Install requirements with `python -m pip install -r requirements.txt` and start `jupyter lab`. The notebook is available for review without these modules. Training has not been rerun outside the course environment.
+The notebook is readable on GitHub. Execution requires licensed copies of `TreasureMaze.py` and `GameExperience.py` alongside `treasure-maze.ipynb`. The original course supplied both modules separately. Neither is included in this repository.
+
+With those dependencies available, the local Jupyter environment starts from the repository root.
+
+```sh
+python -m pip install -r requirements.txt
+jupyter lab
+```
+
+Training outside the original course environment remains unconfirmed.
